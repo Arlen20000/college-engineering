@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs - Engineering College</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Engineering College</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">Programs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admissions.html">Admissions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="student-life.html">Student Life</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-2" href="registration.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="section-padding" style="margin-top: 76px;">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="mb-4">About Engineering College</h1>
+                    <p class="lead">Since 1975, Engineering College has been at the forefront of engineering education, fostering innovation and preparing the next generation of engineering leaders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative image for Programs/About -->
+    <img src="assets/images/Central-park.jpg"  
+     alt="Students collaborating in a campus lab" 
+     class="img-fluid rounded mx-auto d-block" 
+     loading="lazy">
+
+
+    <!-- Programs Section -->
+    <section class="bg-light-gray section-padding">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Programs</h2>
+
+            <!-- Program Filters -->
+            <div class="text-center mb-4">
+                <div class="btn-group" role="group" aria-label="Program filters">
+                    <button type="button" class="btn btn-outline-primary active" data-program-filter="all">
+                        All Programs
+                    </button>
+                    <button type="button" class="btn btn-outline-primary" data-program-filter="undergraduate">
+                        Undergraduate
+                    </button>
+                    <button type="button" class="btn btn-outline-primary" data-program-filter="graduate">
+                        Graduate
+                    </button>
+                </div>
+            </div>
+
+            <!-- Program Cards -->
+            <div class="row g-4">
+                <!-- Computer Science -->
+                <div class="col-md-6 col-lg-4 fade-in" data-program-type="undergraduate">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3">Computer Science</h3>
+                            <p>Learn software development, algorithms, artificial intelligence, and more.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Software Engineering</li>
+                                <li>✓ Data Structures</li>
+                                <li>✓ Machine Learning</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary">Program Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Engineering -->
+                <div class="col-md-6 col-lg-4 fade-in" data-program-type="undergraduate">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3">Computer Engineering</h3>
+                            <p>Bridge hardware and software with embedded systems and computer architecture.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Digital Design</li>
+                                <li>✓ Microprocessors</li>
+                                <li>✓ Computer Networks</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary">Program Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Electrical Engineering -->
+                <div class="col-md-6 col-lg-4 fade-in" data-program-type="undergraduate">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3">Electrical Engineering</h3>
+                            <p>Study power systems, electronics, and control systems.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Circuit Design</li>
+                                <li>✓ Power Electronics</li>
+                                <li>✓ Signal Processing</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary">Program Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Masters in Computer Science -->
+                <div class="col-md-6 col-lg-4 fade-in" data-program-type="graduate">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3">MS in Computer Science</h3>
+                            <p>Advanced studies in computing theory and applications.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Advanced Algorithms</li>
+                                <li>✓ Distributed Systems</li>
+                                <li>✓ Research Projects</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary">Program Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Masters in Data Science -->
+                <div class="col-md-6 col-lg-4 fade-in" data-program-type="graduate">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3">MS in Data Science</h3>
+                            <p>Master big data analytics and machine learning.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Statistical Analysis</li>
+                                <li>✓ Deep Learning</li>
+                                <li>✓ Data Visualization</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary">Program Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PhD Program -->
+                <div class="col-md-6 col-lg-4 fade-in" data-program-type="graduate">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3">PhD in Engineering</h3>
+                            <p>Conduct cutting-edge research in your chosen field.</p>
+                            <ul class="list-unstyled">
+                                <li>✓ Research Methodology</li>
+                                <li>✓ Thesis Development</li>
+                                <li>✓ Publication Support</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary">Program Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnerships Section -->
+    <section class="section-padding" id="partnerships">
+        <div class="container">
+            <h2 class="text-center mb-5">Industry Partnerships</h2>
+            <div class="row g-4">
+                <div class="col-md-4 text-center fade-in">
+                    <h3 class="h5">Research Collaboration</h3>
+                    <p>Partner with leading tech companies on innovative projects</p>
+                </div>
+                <div class="col-md-4 text-center fade-in">
+                    <h3 class="h5">Internship Program</h3>
+                    <p>Gain hands-on experience with industry leaders</p>
+                </div>
+                <div class="col-md-4 text-center fade-in">
+                    <h3 class="h5">Career Support</h3>
+                    <p>Direct pipeline to job opportunities with partners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Engineering College</h5>
+                    <p>Excellence in Engineering Education</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>&copy; 2025 Engineering College. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/interactive.js"></script>
+</body>
+</html>

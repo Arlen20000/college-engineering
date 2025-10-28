@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Engineering College</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Engineering College</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Programs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admissions.html">Admissions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="student-life.html">Student Life</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-outline-light ms-2" href="registration.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="section-padding" style="margin-top: 76px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h1 class="mb-4">Contact Us</h1>
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h2 class="h5 mb-3">Visit Us</h2>
+                            <p><strong>Address:</strong><br>
+                            123 College Avenue<br>
+                            Engineering District<br>
+                            Tech City, TC 12345</p>
+                            
+                            <h2 class="h5 mb-3 mt-4">Contact Information</h2>
+                            <p><strong>Phone:</strong> (555) 123-4567<br>
+                            <strong>Email:</strong> info@engineeringcollege.edu<br>
+                            <strong>Hours:</strong> Monday-Friday, 8:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h2 class="h5 mb-3">Connect With Us</h2>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="btn btn-outline-primary">Facebook</a>
+                                <a href="#" class="btn btn-outline-primary">Twitter</a>
+                                <a href="#" class="btn btn-outline-primary">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h2 class="h4 mb-4">Send Us a Message</h2>
+
+                            <!-- Success Message -->
+                            <div class="alert alert-success d-none" id="contactSuccess" role="alert">
+                                Your message has been sent successfully! We'll get back to you soon.
+                            </div>
+
+                            <form id="contactForm" class="needs-validation" novalidate>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Your Name *</label>
+                                    <input type="text" class="form-control" id="name" required
+                                           minlength="2" pattern="[A-Za-z ]{2,50}">
+                                    <div class="invalid-feedback">
+                                        Please enter your name (2-50 characters, letters only)
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                    <div class="invalid-feedback">
+                                        Please enter a valid email address
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject *</label>
+                                    <input type="text" class="form-control" id="subject" required
+                                           minlength="2" maxlength="100">
+                                    <div class="invalid-feedback">
+                                        Please enter a subject (2-100 characters)
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" rows="5" required
+                                              minlength="10" maxlength="1000"></textarea>
+                                    <div class="invalid-feedback">
+                                        Please enter your message (10-1000 characters)
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="antiSpam" class="form-label">Anti-Spam: What is the name of our college? *</label>
+                                    <input type="text" class="form-control" id="antiSpam" required>
+                                    <div class="invalid-feedback">
+                                        Please answer the anti-spam question correctly
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Engineering College</h5>
+                    <p>Excellence in Engineering Education</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>&copy; 2025 Engineering College. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/forms.js"></script>
+</body>
+</html>
